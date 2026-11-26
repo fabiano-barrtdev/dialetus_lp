@@ -6,6 +6,8 @@
     <title>Dialetus | Sua voz, traduzida para o mundo</title>
     <meta name="description" content="Tradução em tempo real com alta fidelidade para facilitar sua comunicação global.">
 
+    <meta name="apple-itunes-app" content="app-id=6779330673">
+
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dialetus.app/">
     <meta property="og:title" content="Dialetus | Sua voz, traduzida para o mundo">
@@ -175,15 +177,12 @@
                         Transcrição precisa e tradução automática com a clareza que você precisa. O Dialetus é feito para profissionais que não têm tempo a perder.
                     </p>
                     
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                        <button class="btn-primary py-4 px-10 text-lg">
-                            <i data-lucide="apple" class="w-6 h-6 fill-current"></i>
-                            App Store
-                        </button>
-                        <button class="btn-outline py-4 px-10 text-lg">
-                            <i data-lucide="play" class="w-5 h-5 fill-current"></i>
-                            Google Play
-                        </button>
+                    <div id="download" class="scroll-mt-32">
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-2" data-store-badges>
+                            <a href="https://apps.apple.com/br/app/dialetus/id6779330673" target="_blank" rel="noopener" data-store="ios" class="inline-flex"><img src="badges/app-store-pt-BR.svg" alt="Baixar na App Store" height="52" style="height:52px;width:auto"></a>
+                            <a href="https://play.google.com/store/apps/details?id=dev.barrt.dialetus&hl=pt_BR" target="_blank" rel="noopener" data-store="android" class="inline-flex"><img src="badges/google-play-pt-BR.svg" alt="Disponível no Google Play" height="52" style="height:52px;width:auto"></a>
+                        </div>
+                        <p class="text-sm mt-1 min-h-[1.25rem]" data-store-alt></p>
                     </div>
                 </div>
 
@@ -401,9 +400,9 @@
                 <div class="text-gray-400 font-bold text-sm">
                     Copyright © 2026 Dialetus. Todos os direitos reservados.
                 </div>
-                <div class="flex gap-6">
-                    <i data-lucide="apple" class="w-6 h-6 text-gray-400 hover:text-primary cursor-pointer"></i>
-                    <i data-lucide="play" class="w-6 h-6 text-gray-400 hover:text-primary cursor-pointer"></i>
+                <div class="flex flex-wrap items-center justify-center gap-2" data-store-badges>
+                    <a href="https://apps.apple.com/br/app/dialetus/id6779330673" target="_blank" rel="noopener" data-store="ios" class="inline-flex"><img src="badges/app-store-pt-BR.svg" alt="Baixar na App Store" height="52" style="height:52px;width:auto"></a>
+                    <a href="https://play.google.com/store/apps/details?id=dev.barrt.dialetus&hl=pt_BR" target="_blank" rel="noopener" data-store="android" class="inline-flex"><img src="badges/google-play-pt-BR.svg" alt="Disponível no Google Play" height="52" style="height:52px;width:auto"></a>
                 </div>
             </div>
         </div>
@@ -412,5 +411,6 @@
     <script>
         lucide.createIcons();
     </script>
+    <script src="store-badges.js"></script>
 </body>
 </html>
